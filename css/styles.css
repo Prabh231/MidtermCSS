@@ -3,6 +3,7 @@
   margin: 0;
   padding: 0;
   /* 1. Adjust box-sizing so element dimensions include padding and borders (1 mark) */
+   box-sizing: border-box;
 }
 
 html {
@@ -11,6 +12,7 @@ html {
 
 body {
   /* 2. Apply a custom web font (e.g., from a web font service) (2 marks) */
+  font-family: Arial, sans-serif;
   color: #222;
   line-height: 1.6;
 }
@@ -18,6 +20,9 @@ body {
 /* Navigation */
 nav {
   /* 3. Make the nav bar stay fixed at the top when scrolling (2 marks) */
+  position: fixed;
+  top: 0;
+  width: 100%;
   background: white;
   display: flex;
   justify-content: space-between;
@@ -38,11 +43,31 @@ nav ul {
 }
 
 /* 4. Style the navigation links: spacing, appearance, and various link states (2 marks) */
+nav a {
+  text-decoration: none;
+  color: #222;
+  padding: 0.5rem 1rem;
+}
 
+nav a:visited {
+  color: #555;
+}
+
+nav a:hover {
+  color: #0077cc;
+}
+
+nav a:active {
+  color: #ff6600;
+}
 
 /* Hero Section */
 .hero {
   /* 5. Add a background image and center it within the element (2 marks) */
+  background-image: url('../assets/img.jpg');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
   color: white;
   text-align: center;
   padding: 6rem 2rem;
@@ -50,12 +75,14 @@ nav ul {
 
 .hero h1 {
   /* 6. Set the font size to roughly 25px using rem units (1 mark) */
+  font-size: 1.6rem;
   font-weight: 700;
 }
 
 .hero p {
   margin-top: 1rem;
   /* 7. Set the font size to roughly 20px using rem units (1 mark) */
+  font-size: 1.25rem;
 }
 
 /* Section Base */
@@ -70,10 +97,12 @@ section {
   font-size: 3.2rem;
   margin-bottom: 2rem;
   /* 8. Make the heading text all uppercase (1 mark) */
+  text-transform: uppercase;
   color: #1f2937;
 }
 
 .card {
+  position: relative;
   background: #f9f9f9;
   padding: 2rem;
   border-radius: 8px;
@@ -82,6 +111,9 @@ section {
 
 .badge {
   /* 9. Position this element overlapping the top-right of the .card container (4 marks) */
+  position: absolute;
+  top: -10px;
+  right: -10px;
   background: #e63946;
   color: white;
   padding: 0.25rem 0.75rem;
@@ -110,6 +142,10 @@ section {
 .contact-form input,
 .contact-form textarea {
   /* 10. Apply visual styles based on the form mockup provided (4 marks) */
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.25rem;
 }
 
 .contact-form button {
